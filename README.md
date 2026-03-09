@@ -1,6 +1,8 @@
-# Passport Form Filler
+# kbri-stockholm-passport-filler
 
-Fills the Indonesian Embassy (Stockholm) passport application form (`formulir-paspor.pdf`) programmatically. Characters are placed into the form's individual character boxes using coordinate-based text overlay — no AcroForm fields involved.
+A tool to help fill the Indonesian Embassy (Stockholm) passport application form (`formulir-paspor.pdf`) programmatically. You provide your data in the script, and it places the characters into the form's individual boxes — no manual typing into the PDF needed.
+
+> **Disclaimer:** This project is not affiliated with or endorsed by KBRI Stockholm or the Indonesian government. It is an independent tool made to simplify filling out the form. Always verify the output before submitting.
 
 The blank form template (`formulir-paspor.pdf`) is the official form from the Indonesian Embassy in Stockholm:
 
